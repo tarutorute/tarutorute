@@ -1,16 +1,22 @@
-## Hi there 👋
+# 立神 涼汰（Ryota Tategami）
+HAL東京 夜間ゲーム学科（2026〜）
+Unity / C# を中心にゲーム開発を学習予定。
+イラスト制作は Clip Studio Paint を使用しています。
 
-<!--
-**tarutorute/tarutorute** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🎮 Skills
+- Unity（UI / 2D / C#）
+- Git / GitHub
+- Clip Studio Paint（イラスト・キャラデザイン）
 
-Here are some ideas to get you started:
+## 📚 Learning
+- C#（Unity基礎 → ゲーム制作）
+- GitHubを使った制作フロー
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎯 Goals
+- オリジナルギャルゲーの制作
+- **バンダイナムコスタジオに就職（ゲーム開発職）**
+
+## 🚀 Projects
+### 🔸 ButtonTest（Unity）
+Unity基礎の学習用プロジェクト。
+
