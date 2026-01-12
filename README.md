@@ -1,4 +1,4 @@
-# 立神 涼汰（Ryota Tategami）
+tarutorute
 
 HAL東京 夜間ゲーム学科（2026〜）  
 Unity / C# を中心にゲーム開発を学習予定。  
