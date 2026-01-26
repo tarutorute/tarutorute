@@ -1,6 +1,6 @@
 tarutorute
 
-HAL東京 夜間ゲーム学科（2026〜）  
+HAL東京 ゲーム学科（2026〜）  
 Unity / C# を中心にゲーム開発を学習予定。  
 イラスト制作は Clip Studio Paint を使用しています。
 
